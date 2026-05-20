@@ -1,0 +1,10 @@
+{
+  "cssTheme": "Blue Topaz",
+  "accentColor": "#5e83d9",
+  "textFontFamily": "0xProto Nerd Font Mono",
+  "monospaceFontFamily": "DejaVu Sans",
+  "baseFontSize": 20,
+  "baseFontSizeAction": true,
+  "enabledCssSnippets": [],
+  "theme": "moonstone"
+}
